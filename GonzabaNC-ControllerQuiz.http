@@ -1,0 +1,6 @@
+@GonzabaNC_ControllerQuiz_HostAddress = http://localhost:5220
+
+GET {{GonzabaNC_ControllerQuiz_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
